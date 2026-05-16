@@ -1,12 +1,12 @@
 {
-  "verified_at": "2026-05-16T07:21:10Z",
+  "verified_at": "2026-05-16T22:20:12Z",
   "static": {
     "pass": false,
-    "missing": 59
+    "missing": 78
   },
   "spider": {
     "pass": false,
-    "broken": 487
+    "broken": 426
   },
   "residual": {
     "pass": true,
