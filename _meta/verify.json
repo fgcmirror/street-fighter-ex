@@ -1,0 +1,16 @@
+{
+  "verified_at": "2026-05-16T07:21:10Z",
+  "static": {
+    "pass": false,
+    "missing": 59
+  },
+  "spider": {
+    "pass": false,
+    "broken": 487
+  },
+  "residual": {
+    "pass": true,
+    "files": 0
+  },
+  "pass": false
+}
